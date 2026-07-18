@@ -4,15 +4,8 @@ class Rr < Formula
   version "1.0.0"
   license "MIT"
 
-  on_arm do
-    url "https://github.com/mui-z/rr/releases/download/v#{version}/rr.artifactbundle.zip"
-    sha256 "REPLACE_WITH_ARM64_SHA256"
-  end
-
-  on_intel do
-    url "https://github.com/mui-z/rr/releases/download/v#{version}/rr.artifactbundle.zip"
-    sha256 "REPLACE_WITH_X86_64_SHA256"
-  end
+  url "https://github.com/mui-z/rr/releases/download/v#{version}/rr.artifactbundle.zip"
+  sha256 "f58effc32216359c747c6896d7286f8fbd39267e22fe23dc2c6555355464306b"
 
   def install
     if Hardware::CPU.arm?
